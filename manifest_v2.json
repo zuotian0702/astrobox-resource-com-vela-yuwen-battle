@@ -1,0 +1,67 @@
+{
+  "item": {
+    "id": "com.vela.yuwen.battle",
+    "restype": "quick_app",
+    "name": "语文争锋",
+    "description": "适配圆表和方表，\n覆盖古诗文默写、文言实词虚词、课文理解、字音字形、成语运用、名著与文学常识等考点\n目前仅有语文八年级上册题库，UI很原始，啥都没调\n可以备份错题集，但同步插件暂未开放，暂无法恢复和导入及保存至手机",
+    "preview": [
+      "media/8693.webp",
+      "media/9190.webp",
+      "media/9198.webp",
+      "media/9200.webp"
+    ],
+    "icon": "media/9268.webp",
+    "cover": "media/9298.png",
+    "author": [
+      {
+        "name": "zuotian0702",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "语文争锋",
+      "url": "https://yuwenzhengfeng.app.workbuddy.host/?sharecode=XWBNZMKVXG",
+      "icon": "link-simple"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.vela.yuwen.battle.debug.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.vela.yuwen.battle.debug.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.vela.yuwen.battle.debug.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws441": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.vela.yuwen.battle.debug.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.vela.yuwen.battle.debug.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws541": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.vela.yuwen.battle.debug.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.vela.yuwen.battle.debug.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
